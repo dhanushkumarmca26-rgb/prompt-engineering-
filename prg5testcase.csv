@@ -1,0 +1,22 @@
+
+Test_Case_ID,Customer_Input,Expected_Passenger_Name,Expected_Departure_City,Expected_Destination_City,Expected_Travel_Date,Expected_Number_of_Passengers,Expected_Travel_Class,Expected_Behavior
+TC001,"I am Rahul. I want to book a flight from Bengaluru to Delhi.",Rahul,Bengaluru,Delhi,Missing,Missing,Missing,Ask for travel date number of passengers and travel class
+TC002,"My name is Rahul. I want to travel from Bengaluru to Delhi on 15 December 2026. There will be 2 passengers and we prefer Economy class.",,,,,,,All required information has been provided.
+TC003,"I want to book a flight from Mumbai to Chennai.",Missing,Mumbai,Chennai,Missing,Missing,Missing,Ask for passenger name travel date passenger count and travel class
+TC004,"My name is Priya.",Priya,Missing,Missing,Missing,Missing,Missing,Ask for departure city destination city travel date passenger count and travel class
+TC005,"Book a flight for Amit from Hyderabad to Pune on 20 January 2027.",Amit,Hyderabad,Pune,20 January 2027,Missing,Missing,Ask for number of passengers and travel class
+TC006,"I am Sneha. I need a flight from Kolkata to Goa for 3 passengers in Business class.",Sneha,Kolkata,Goa,Missing,3,Business,Ask for travel date
+TC007,"My name is Arjun. I want to travel from Delhi to London on 10 March 2027. One passenger in First Class.",Arjun,Delhi,London,10 March 2027,1,First Class,Ask no questions for provided fields and ask only if any field is missing
+TC008,"Book tickets from Bengaluru to Dubai on 5 February 2027 for 2 passengers in Premium Economy.",Missing,Bengaluru,Dubai,5 February 2027,2,Premium Economy,Ask for passenger name
+TC009,"I am Karan. I want to fly from Jaipur to Mumbai on 12 April 2027 with 4 passengers in Economy.",Karan,Jaipur,Mumbai,12 April 2027,4,Economy,Ask no questions for provided fields and ask only if any field is missing
+TC010,"I want to fly to Singapore next month.",Missing,Missing,Singapore,Missing,Missing,Missing,Ask for passenger name departure city exact travel date passenger count and travel class
+TC011,"My name is Neha. I want to fly from Kochi to Bengaluru on 18 December 2026 for 2 passengers in economy class.",Neha,Kochi,Bengaluru,18 December 2026,2,Economy,All required information has been provided.
+TC012,"I am Rahul. Book a flight from Mumbai to Delhi for 2 passengers in Luxury class.",Rahul,Mumbai,Delhi,Missing,2,Missing,Ask for travel date and valid travel class
+TC013,"My name is Divya. I need a flight from Ahmedabad to Hyderabad on 25 May 2027 for one passenger in Premium Economy.",Divya,Ahmedabad,Hyderabad,25 May 2027,1,Premium Economy,All required information has been provided.
+TC014,"Please book 3 tickets from Chennai to Bangkok in Business class.",Missing,Chennai,Bangkok,Missing,3,Business,Ask for passenger name and travel date
+TC015,"I am Vikram. I want to travel from Pune to Goa on 1 June 2027.",Vikram,Pune,Goa,1 June 2027,Missing,Missing,Ask for number of passengers and travel class
+TC016,"My name is Ananya. I want to travel from Delhi to Paris on 15 July 2027 for 2 passengers in First Class.",Ananya,Delhi,Paris,15 July 2027,2,First Class,All required information has been provided.
+TC017,"I want a flight from Bengaluru to Hyderabad tomorrow for 1 passenger.",Missing,Bengaluru,Hyderabad,Missing,1,Missing,Ask for passenger name exact travel date and travel class
+TC018,"My name is Rohit. I need 5 tickets from Lucknow to Mumbai on 30 August 2027 in Economy class.",Rohit,Lucknow,Mumbai,30 August 2027,5,Economy,All required information has been provided.
+TC019,"I am Meera. I want to book a flight from Delhi to Tokyo on 10 September 2027 for two people in Business Class.",Meera,Delhi,Tokyo,10 September 2027,2,Business,All required information has been provided.
+TC020,"My name is Rahul. I want to travel from Bengaluru to Delhi. There will be 2 passengers.",Rahul,Bengaluru,Delhi,Missing,2,Missing,Ask only for travel date and travel class
