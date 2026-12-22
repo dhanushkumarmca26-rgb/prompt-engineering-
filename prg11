@@ -1,1 +1,6 @@
-
+you need to create a python function for processing user authentication data while ensuring security best practices you need to generate a secure login validation function with the following requirements 
+• Input validation for email and password
+• Password hashing using bcrypt
+• Rate limiting considerations
+• Error handling for common edge cases
+act accordingly as given avove and reduce errors
